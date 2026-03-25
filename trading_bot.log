@@ -1,0 +1,12 @@
+2026-03-26 00:33:44,418 - INFO - Binance Client successfully initialize ho gaya.
+2026-03-26 00:33:45,856 - INFO - Ping successful! Binance API se connection jud gaya hai.
+2026-03-26 00:33:46,065 - INFO - Aapka USDT Balance: 5000.00000000
+2026-03-26 00:40:51,467 - INFO - Binance Client successfully initialize ho gaya.
+2026-03-26 00:40:51,476 - INFO - MARKET Order Request -> Symbol: BTCUSDT, Side: BUY, Qty: 0.01
+2026-03-26 00:40:52,991 - INFO - MARKET Order SUCCESS: OrderID=12992871134, Status=NEW
+2026-03-26 00:41:19,685 - INFO - Binance Client successfully initialize ho gaya.
+2026-03-26 00:41:19,698 - INFO - LIMIT Order Request -> Symbol: BTCUSDT, Side: SELL, Qty: 0.01, Price: 60000.0
+2026-03-26 00:41:20,788 - ERROR - Binance API Error (Limit Order): 400 - Limit price can't be lower than 67276.92.
+2026-03-26 00:46:01,134 - INFO - Binance Client successfully initialize ho gaya.
+2026-03-26 00:46:01,140 - INFO - LIMIT Order Request -> Symbol: BTCUSDT, Side: SELL, Qty: 0.01, Price: 75000.0
+2026-03-26 00:46:02,747 - INFO - LIMIT Order SUCCESS: OrderID=12992876852, Status=NEW
